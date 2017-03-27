@@ -50,7 +50,7 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 	>原因有很多，比如
 	
-	>- 你的 [notification center](https://github.com/settings/notifications) 设置的是 `Automatic watching` ，所以你在 writer 002 仓库发言后就自动  `watching`  了；
+	>- 你的 [notification center](https://github.com/settings/notifications) 设置的是 `Automatic watching` ，所以你在 feiyang 仓库发言后就自动  `watching`  了；
 	>- 你的 notification center 没设置 `Automatic watching` ，但你点击了仓库的 `watching` 选项。
 
 - 为什么我会收到邮件提醒？
