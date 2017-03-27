@@ -16,18 +16,14 @@
 注册完成后，找到[https://github.com/huanquds/feiyang/](飞扬项目)，对仓库进行fork.方法如下图所示。
 ![如图示点击即可复刻](https://img.alicdn.com/imgextra/i2/3160674239/TB2TyURkZtnpuFjSZFvXXbcTpXa_!!3160674239.jpg)
 
----
 ## 认识github基础界面；
 ![项目界面认识](https://img.alicdn.com/imgextra/i3/3160674239/TB2BCIQkYlmpuFjSZFlXXbdQXXa_!!3160674239.jpg?t=1490609477000)
 
-***
 
 ### 具体使用场景一：code场景（由甲方环趣电商更新）：
 	- 1）第一周文件包为ch1,第二周文件包为ch2,第三周文件包为ch3，以此类推；
 	- 2）每一周的文件包里会对应当周项目运营表，项目计划表，课程预告，课程链接；
 ![项目仓库认识](https://img.alicdn.com/imgextra/i3/3160674239/TB27osKk.dnpuFjSZPhXXbChpXa_!!3160674239.jpg)
-
-
 
 ### 具体使用场景二：issue场景（由双方共同协作，类似于论坛）：
 	- 1）飞扬环趣双方都可在该[项目issue链接](https://github.com/huanquds/feiyang/issues)上提出问题、公告、建议；
@@ -36,7 +32,6 @@
         - 3）飞扬当周的问题需在当周周六前提完，请勿提重复问题，环趣会进行回复。当周日为issue指定答疑时间；
 
 ![如何使用issue提问，发公告等](https://img.alicdn.com/imgextra/i4/3160674239/TB2VzkPk.dnpuFjSZPhXXbChpXa_!!3160674239.jpg)
-
 
 ### 具体使用场景三：wiki场景（环趣会将重复复用的运营知识，类目规则、技巧等放在此处）：
 	- 1）飞扬团队成员在提问题前，可以索引[wiki地址](https://github.com/huanquds/feiyang/wiki)，看是否自己的问题已经得到了答案；
