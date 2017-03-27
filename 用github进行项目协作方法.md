@@ -16,8 +16,11 @@
 注册完成后，找到[https://github.com/huanquds/feiyang/](飞扬项目)，对仓库进行fork.方法如下图所示。
 ![如图示点击即可复刻](https://img.alicdn.com/imgextra/i2/3160674239/TB2TyURkZtnpuFjSZFvXXbcTpXa_!!3160674239.jpg)
 
-           - 1）认识github基础界面；
+---
+## 认识github基础界面；
 ![项目界面认识](https://img.alicdn.com/imgextra/i3/3160674239/TB2BCIQkYlmpuFjSZFlXXbdQXXa_!!3160674239.jpg?t=1490609477000)
+
+***
 
 ### 具体使用场景一：code场景（由甲方环趣电商更新）：
 	- 1）第一周文件包为ch1,第二周文件包为ch2,第三周文件包为ch3，以此类推；
