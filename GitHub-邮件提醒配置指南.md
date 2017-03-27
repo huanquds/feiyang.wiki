@@ -60,7 +60,7 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 再看一下课程团队发布重要通告时遵循什么规则：
 
-1. 在 Issues 发布通告正文，正文中输入 `@huanqu/feiyang`  mention [feiyang team](https://github.com/orgs/huanqu/teams/feiyang)
+1. 在 Issues 发布通告正文，正文中输入 `@huanqu/feiyang`  mention [feiyang](https://github.com/orgs/huanqu/feiyang)
 2. 在微信群中用群公告的方式 @所有人 通知大伙儿查看该公告 Issue，且给出 Issue 链接
 3. 用 email 通知近期需要重点查看的 Issue 公告
 
