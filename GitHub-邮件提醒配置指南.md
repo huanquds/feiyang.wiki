@@ -14,7 +14,7 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 在往下看前，建议先用 2 分钟思考一下这个问题：
 
->GitHub 作为全球最大的程序员协作平台，必然有优雅高效的消息提醒机制。但你收件箱不断收到 GitHub Writer002 仓库的消息，白花花一片心烦意乱。为什么你收到的消息提醒方式如此不优雅？
+>GitHub 作为全球最大的程序员协作平台，必然有优雅高效的消息提醒机制。但你收件箱不断收到 GitHub feiyang 仓库的消息，白花花一片心烦意乱。为什么你收到的消息提醒方式如此不优雅？
 
 其实只要连问自己 3 个为什么，一般都能找到解决思路：
 
@@ -60,8 +60,8 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 
 再看一下课程团队发布重要通告时遵循什么规则：
 
-1. 在 Issues 发布通告正文，正文中输入 `@huanqu/feiyang`  mention [feiyang](https://github.com/orgs/huanqu/feiyang)
-2. 在微信群中用群公告的方式 @所有人 通知大伙儿查看该公告 Issue，且给出 Issue 链接
+1. 在 Issues 发布通告正文，正文中输入 `@huanquds/feiyang`  mention [feiyang](https://github.com/orgs/huanquds/feiyang)
+2. 在QQ群中用群公告的方式 @所有人 通知大伙儿查看该公告 Issue，且给出 Issue 链接
 3. 用 email 通知近期需要重点查看的 Issue 公告
 
 嗯哼，基于这些已知信息，现在你基本能根据自己需求，想到如何避免被 issue 信息轰炸又不错过课程重要通知了吧！如果没有，来看看别人如何解决这个问题的----
@@ -72,7 +72,7 @@ GitHub 作为开智课程的主题交流、笔记提交&互评、活动发起及
 	
 - 邮件接收 GitHub 通知，但仅收到自己参与的 Issues 消息和提到（@mention）自己的
 - 以会话方式收到，而非每个 Issue comment 都为单独的一封邮件
-- 收到 GitHub writer002 邮件能汇总到某个地方，空闲时可集中查阅处理，不会挤爆收件箱干扰正常工作，如图：
+- 收到 GitHub feiyang 邮件能汇总到某个地方，空闲时可集中查阅处理，不会挤爆收件箱干扰正常工作，如图：
 
 ![](http://openmindclub.qiniudn.com/share/GitHubNotification1.png)
 
@@ -134,7 +134,7 @@ PS. 如果是你自己个人的仓库，这样设置之后，即使没有 watchi
 
 
 1. 课程会有不少有意思的、由学员发起的 Issue 讨论，按以上方式配置后就没法及时知晓了，所以，建议课程期间至少每三天固定时间看看 GitHub  Issues 消息，并重点查看学员群公告通知要看的 Issue；
-2. 自己参与了某个 Issue 却不想持续收到 email 通知，比如报名了 [环趣电商培训 ](https://github.com/OpenMindClub/Writer002/issues/21) ，可以进入该 Issue 页面，如图示点选该 Issue 旁的 `Unsubscribe` 选项，这样就不会再收到这个 Issue 的通知啦；
+2. 自己参与了某个 Issue 却不想持续收到 email 通知，比如报名了 [环趣电商培训 ](https://github.com/huanquds/feiyang/issues/4) ，可以进入该 Issue 页面，如图示点选该 Issue 旁的 `Unsubscribe` 选项，这样就不会再收到这个 Issue 的通知啦；
 	 ![](https://camo.githubusercontent.com/d870aee1814992dc15a10adb3c116dcf2d95eb94/687474703a2f2f75706c6f61642d696d616765732e6a69616e7368752e696f2f75706c6f61645f696d616765732f3435343937362d353634653639663639383162396365322e6a70673f696d6167654d6f6772322f6175746f2d6f7269656e742f7374726970253743696d61676556696577322f322f772f31323430)    
 3. 入手一个新工具，先翻**官方文档**，可以让自己少走很多弯路。遇到问题先找官方文档查阅一手资料也是很多高手的默认习惯。《[GitHub Guides](https://guides.github.com/)》《[GitHub Help](https://help.github.com/)》，你翻过吗？
 
